@@ -2,7 +2,7 @@
 
 This is a simple command-line banking application written in Java.
 
-[![Run on OnlineGDB](https://img.shields.io/badge/Run%20on-OnlineGDB-blue?logo=java&style=for-the-badge)](https://onlinegdb.com/H827FbM2t)
+[![Run on OnlineGDB](https://img.shields.io/badge/Run%20on-OnlineGDB-blue?logo=java&style=for-the-badge)](https://onlinegdb.com/bRvlrcYVx)
 
 ## Features
 
